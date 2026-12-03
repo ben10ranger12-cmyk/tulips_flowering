@@ -1,17 +1,4 @@
-"""
-3D Tulips flowering  -  black background, no text, camera orbit.
 
-  Stage 1  a glowing wire NET grows: floor grid ripples, stems rise,
-           leaves unfurl, closed buds appear (only net lines, no colour)
-  Stage 2  colours are poured into the net tulip by tulip while the petals
-           open in 3D
-  Stage 3  everything keeps swaying, sparkles float up, camera keeps orbiting
-
-Needs:  pip install numpy matplotlib
-Run  :  python tulips_flowering_3d.py
-Save :  python tulips_flowering_3d.py --save tulips.gif --seconds 30 --fps 20
-        (a .mp4 also works if ffmpeg is installed)
-"""
 import argparse
 import itertools
 import time
